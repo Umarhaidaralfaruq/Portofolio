@@ -1,14 +1,12 @@
 {
   "profile": {
-    "name": "Nama Kamu",
+    "name": "Umar Haidar Al Faruq",
     "role": "Web GIS & Full-Stack Developer",
     "availability": "Open for Collaboration & Opportunities",
     "headline": "Membangun sistem visualisasi data saintifik, Web GIS, dan aplikasi web operasional yang cepat & presisi.",
     "bio": "Fokus mengembangkan antarmuka analitik berbasis peta interaktif, pemrosesan data observasi real-time, serta sistem pendukung keputusan (Decision Support System) yang andal di desktop maupun perangkat mobile.",
     "location": "Indonesia",
-    "email": "emailkamu@domain.com",
-    "github": "https://github.com/username",
-    "linkedin": "https://linkedin.com/in/username"
+    "email": "haidarumar10@gmail.com",
   },
   "projects": [
     {
