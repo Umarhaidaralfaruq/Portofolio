@@ -1,0 +1,70 @@
+{
+  "profile": {
+    "name": "Nama Kamu",
+    "role": "Web GIS & Full-Stack Developer",
+    "availability": "Open for Collaboration & Opportunities",
+    "headline": "Membangun sistem visualisasi data saintifik, Web GIS, dan aplikasi web operasional yang cepat & presisi.",
+    "bio": "Fokus mengembangkan antarmuka analitik berbasis peta interaktif, pemrosesan data observasi real-time, serta sistem pendukung keputusan (Decision Support System) yang andal di desktop maupun perangkat mobile.",
+    "location": "Indonesia",
+    "email": "emailkamu@domain.com",
+    "github": "https://github.com/username",
+    "linkedin": "https://linkedin.com/in/username"
+  },
+  "projects": [
+    {
+      "id": "marlin-forecaster",
+      "title": "MARLIN — Marine Current Intelligence",
+      "subtitle": "Sistem Prakiraan Operasional Arus Laut 12 Jam & Evaluasi Validasi HF Radar",
+      "category": "Web GIS & Oceanography",
+      "year": "2026",
+      "featured": true,
+      "role": "Frontend & Web GIS Developer",
+      "status": "Production (PWA)",
+      "liveUrl": "https://marlin-marine-current-intelligence.vercel.app",
+      "repoUrl": "",
+      "summary": "Platform pendukung keputusan operasional maritim yang menyajikan prakiraan kecepatan serta arah arus laut 12 jam ke depan, dilengkapi modul evaluasi akurasi model secara temporal dan spasial terhadap sensor observasi HF Radar.",
+      "metrics": [
+        {
+          "label": "Horizon Prakiraan",
+          "value": "12 Jam"
+        },
+        {
+          "label": "Kontrol Kualitas Blok",
+          "value": "≥ 50% Data"
+        },
+        {
+          "label": "Evaluasi Spasial",
+          "value": "RMSE Peta"
+        },
+        {
+          "label": "Arsitektur Web",
+          "value": "PWA Ready"
+        }
+      ],
+      "tech": [
+        "JavaScript (ES6+)",
+        "Leaflet.js",
+        "Chart.js",
+        "PWA / Service Worker",
+        "REST API",
+        "Vercel"
+      ],
+      "caseStudy": {
+        "problem": "Arus laut ekstrem memiliki risiko tinggi bagi keselamatan navigasi pelayaran dan operasi kelautan. Forecaster membutuhkan antarmuka cepat untuk menerjemahkan keluaran angka model prediksi menjadi status kewaspadaan operasional, sekaligus mengaudit akurasi model tersebut terhadap observasi lapangan (HF Radar) yang sering kali memiliki jeda rilis waktu atau data bolong (missing data).",
+        "solution": "Mengembangkan Forecaster Mode pada ekosistem MARLIN yang membagi alur kerja ke dalam dua tab terintegrasi: Prakiraan Operasional untuk pemantauan risiko cepat (dilengkapi konversi satuan m/s ke Knot dan narasi otomatis siap salin), serta Evaluasi & Validasi untuk membandingkan time-series model vs HF Radar beserta peta sebaran error (RMSE) kecepatan dan arah arus.",
+        "features": [
+          "Klasifikasi Risiko Operasional Otomatis: Menerjemahkan kecepatan arus menjadi indikator status AMAN (<1.5 m/s), SIAGA (≥1.5 m/s), WASPADA (≥2.0 m/s), dan AWAS (≥2.5 m/s) lengkap dengan garis ambang bahaya interaktif pada grafik.",
+          "Generator Narasi Buletin & Konversi Satuan Instan: Menghasilkan teks ringkasan puncak kecepatan, jam puncak (WIB), dan arah dominan secara dinamis dalam satuan m/s maupun Knot dengan fitur one-click copy.",
+          "Validasi Time-Series dengan Quality Control (QC): Menyaring data observasi HF Radar per blok 3 jam berdasarkan ambang ketersediaan data minimal 50% serta menyinkronkan rentang jam aktif agar ringkasan puncak tetap akurat.",
+          "Pemetaan Validasi Spasial (Spatial RMSE): Merender overlay heatmap RMSE kecepatan dan RMSE derajat arah arus di atas peta interaktif Leaflet lengkap dengan klasifikasi akurasi spasial.",
+          "Deteksi Kedaluwarsa Data & Mode Mobile Adaptif: Menampilkan peringatan otomatis jika baserun terbaru belum diperbarui melewati batas waktu, serta fitur ekspansi grafik horizontal di layar ponsel."
+        ],
+        "technicalHighlights": [
+          "Sinkronisasi Lintas Baserun: Algoritma pencocokan timeframe otomatis mencari pasangan dataset validasi HF Radar yang beririsan dengan periode prakiraan yang dipilih pengguna.",
+          "Optimasi Jaringan & Pencegahan Race Condition: Mengimplementasikan in-memory Map caching untuk respons API prakiraan, validasi, dan spasial, dikombinasikan dengan token request aktif agar perpindahan dropdown cepat tidak menimpa state UI yang salah.",
+          "Progressive Web App (PWA): Terintegrasi dengan Web App Manifest dan Service Worker sehingga dapat diinstal di perangkat mobile maupun desktop untuk akses lapangan yang responsif."
+        ]
+      }
+    }
+  ]
+}
