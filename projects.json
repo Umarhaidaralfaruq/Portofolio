@@ -20,7 +20,7 @@
       "featured": true,
       "role": "Web GIS, Backend API & ML Pipeline Developer",
       "status": "Production (PWA + FastAPI)",
-      "liveUrl": "https://marlin-marine-current-intelligence.vercel.app",
+      "liveUrl": "https://umarhaidaralfaruq.github.io/MARLIN-Marine-Current-Intelligence-System/index.html",
       "repoUrl": "",
       "summary": "Platform pendukung keputusan operasional maritim dengan pipeline LSTM lokal yang melakukan prediksi serta retrain berkala dan otomatis mengunggah output CSV ke GitHub, di-serve melalui FastAPI cloud-native, serta divisualisasikan pada PWA peta partikel arus dan dasbor evaluasi validasi HF Radar.",
       "metrics": [
