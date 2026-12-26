@@ -1,10 +1,10 @@
 {
   "profile": {
     "name": "Umar Haidar Al Faruq",
-    "role": "Web GIS, ML & Full-Stack Developer",
-    "availability": "Open for Collaboration & Opportunities",
-    "headline": "Membangun sistem visualisasi data saintifik, Web GIS, dan prediksi berbasis Machine Learning.",
-    "bio": "Fokus mengembangkan antarmuka analitik berbasis peta interaktif, pipeline prediksi dan validasi data oseanografi, serta sistem pendukung keputusan (Decision Support System) yang responsif.",
+    "role": "Ocean Science | Data & Intelligent Systems",
+    "availability": "Terbuka untuk Kolaborasi & Peluang",
+    "headline": "Memahami fenomena laut. Mengolah data. Mengembangkan solusi.",
+    "bio": "Saya adalah profesional bidang kelautan yang tertarik pada pengembangan solusi berbasis data dan teknologi. Dengan memadukan pemahaman ilmiah, pengalaman operasional, analisis data, dan pemodelan komputasional, saya berupaya menjembatani pengetahuan sains dengan penerapan teknologi yang bermanfaat.",
     "location": "Indonesia",
     "email": "",
     "github": "https://github.com/umarhaidaralfaruq",
@@ -22,7 +22,7 @@
       "status": "Production (PWA + FastAPI)",
       "liveUrl": "https://umarhaidaralfaruq.github.io/MARLIN-Marine-Current-Intelligence-System/index.html",
       "repoUrl": "",
-      "summary": "Platform pendukung keputusan operasional maritim dengan pipeline LSTM lokal yang melakukan prediksi serta retrain berkala dan otomatis mengunggah output CSV ke GitHub, di-serve melalui FastAPI cloud-native, serta divisualisasikan pada PWA peta partikel arus dan dasbor evaluasi validasi HF Radar.",
+      "summary": "Sistem informasi arus laut yang mengintegrasikan pipeline prediksi LSTM lokal, backend FastAPI, dan antarmuka PWA. Platform menyajikan peta partikel arus, prakiraan operasional 12 jam, serta evaluasi prediksi terhadap observasi HF Radar.",
       "metrics": [
         {
           "label": "Model Prediksi",
