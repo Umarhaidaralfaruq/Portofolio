@@ -1,10 +1,10 @@
 {
   "profile": {
     "name": "Umar Haidar Al Faruq",
-    "role": "Ocean Science | Data & Intelligent Systems",
-    "availability": "Terbuka untuk Kolaborasi & Peluang",
-    "headline": "Memahami fenomena laut. Mengolah data. Mengembangkan solusi.",
-    "bio": "Saya adalah profesional bidang kelautan yang tertarik pada pengembangan solusi berbasis data dan teknologi. Dengan memadukan pemahaman ilmiah, pengalaman operasional, analisis data, dan pemodelan komputasional, saya berupaya menjembatani pengetahuan sains dengan penerapan teknologi yang bermanfaat.",
+    "role": "Oseanografi | Data & Pengembangan Sistem",
+    "availability": "Portofolio Proyek",
+    "headline": "Proyek data kelautan dan pengembangan sistem berbasis web.",
+    "bio": "Saya berlatar belakang oseanografi dengan pengalaman pada survei kelautan dan pelayanan informasi meteorologi maritim. Saya mengembangkan proyek mandiri yang menggabungkan pengolahan data, pemodelan, dan visualisasi geospasial.",
     "location": "Indonesia",
     "email": "",
     "github": "https://github.com/umarhaidaralfaruq",
@@ -14,15 +14,15 @@
     {
       "id": "marlin-forecaster",
       "title": "MARLIN — Marine Current Intelligence System",
-      "subtitle": "Peta Arus Interaktif, Prakiraan LSTM 12 Jam & Validasi Spasial HF Radar",
+      "subtitle": "Peta Arus Interaktif, Prakiraan LSTM 12 Jam, dan Evaluasi terhadap HF Radar",
       "category": "Web GIS & Oceanography",
       "year": "2026",
       "featured": true,
-      "role": "Web GIS, Backend API & ML Pipeline Developer",
-      "status": "Production (PWA + FastAPI)",
+      "role": "Pengembang proyek — pipeline prediksi, API, dan antarmuka web",
+      "status": "Pengembangan aktif",
       "liveUrl": "https://umarhaidaralfaruq.github.io/MARLIN-Marine-Current-Intelligence-System/index.html",
       "repoUrl": "",
-      "summary": "Sistem informasi arus laut yang mengintegrasikan pipeline prediksi LSTM lokal, backend FastAPI, dan antarmuka PWA. Platform menyajikan peta partikel arus, prakiraan operasional 12 jam, serta evaluasi prediksi terhadap observasi HF Radar.",
+      "summary": "MARLIN merupakan proyek pengembangan sistem informasi arus laut. Sistem ini menghubungkan pipeline prediksi LSTM yang dijalankan secara lokal, backend FastAPI, dan antarmuka web berbasis PWA. Fitur yang dikembangkan mencakup peta arus interaktif, prakiraan 12 jam, serta perangkat evaluasi prediksi terhadap data observasi HF Radar.",
       "metrics": [
         {
           "label": "Model Prediksi",
@@ -52,19 +52,20 @@
         "GitHub API"
       ],
       "caseStudy": {
-        "problem": "Arus laut ekstrem berisiko tinggi bagi navigasi pelayaran dan operasi kelautan. Forecaster membutuhkan antarmuka peta partikel dan grafik yang cepat untuk membaca prakiraan arus 12 jam ke depan, memantau kondisi pelabuhan Ketapang (WIB) dan Gilimanuk (WITA), serta mengaudit akurasi prediksi terhadap observasi HF Radar yang memiliki jeda rilis dan missing data—sementara komputasi training/retrain LSTM lebih efisien dijalankan di mesin lokal daripada di lingkungan serverless.",
-        "solution": "Membangun arsitektur hybrid end-to-end: (1) pipeline lokal berbasis LSTM yang menjalankan prediksi dan retrain berkala lalu otomatis melakukan push hasil CSV spasial ke GitHub, (2) backend FastAPI cloud-native yang mengambil data dari GitHub dengan caching, interpolasi grid/rasterisasi, pencocokan spasial cKDTree, dan hitung RMSE, serta (3) frontend PWA (peta utama + Forecaster Mode) dengan konversi m/s ke Knot, ambang bahaya, dan narasi otomatis.",
+        "problem": "Proyek ini berangkat dari kebutuhan untuk menyajikan informasi arus laut dalam bentuk yang lebih mudah dibaca. Data prediksi perlu ditampilkan secara spasial dan temporal, sementara data observasi HF Radar dapat memiliki jeda pembaruan serta bagian data yang kosong. Proses komputasi model juga lebih praktis dijalankan secara lokal.",
+        "solution": "MARLIN dikembangkan dengan membagi proses menjadi tiga bagian: (1) pipeline lokal berbasis LSTM untuk menjalankan prediksi dan memperbarui keluaran data, (2) backend FastAPI untuk mengambil dan menyiapkan data, melakukan pencocokan spasial, serta menghitung metrik evaluasi, dan (3) antarmuka web/PWA untuk menampilkan peta, grafik prakiraan, dan informasi pendukung.",
         "features": [
-          "Peta Partikel Arus Interaktif (index.html): Menampilkan lapisan leaflet-velocity, heatmap raster bicubic, timeline scrubber & play/pause, indikator DATA TIDAK UPDATE, tombol Forecaster Mode bergaya bunglon, kartu status Ketapang (WIB) & Gilimanuk (WITA), serta klik titik perairan untuk time-series lokal.",
-          "Prakiraan Operasional & Ambang Bahaya (forecaster.html): Menyajikan grafik 12 jam dengan klasifikasi AMAN (<1.5 m/s), SIAGA (≥1.5 m/s), WASPADA (≥2.0 m/s), dan AWAS (≥2.5 m/s), toggle satuan m/s ↔ Knot, serta generator narasi buletin siap salin.",
-          "Validasi Time-Series dengan Quality Control (QC): Menyaring observasi HF Radar per blok 3 jam berdasarkan ketersediaan data dan menyelaraskan rentang waktu aktif agar ringkasan puncak serta arah dominan tetap akurat.",
-          "Evaluasi Spasial RMSE (FastAPI + Leaflet): Memadukan titik prediksi dan observasi menggunakan cKDTree untuk menghasilkan peta overlay RMSE kecepatan dan RMSE arah arus beserta rata-rata spasial.",
-          "Pipeline Lokal LSTM → GitHub → Cloud API: Menjaga proses retrain dan inferensi berkala tetap berjalan di komputer lokal dengan push otomatis ke repositori data, sehingga endpoint FastAPI tetap ringan dan responsif."
+          "Peta arus interaktif: menampilkan visualisasi partikel arus, heatmap, timeline, serta pilihan titik untuk melihat deret waktu.",
+          "Forecaster Mode: menampilkan grafik prakiraan hingga 12 jam, pilihan satuan m/s atau knot, dan narasi buletin yang dapat disalin.",
+          "Pemeriksaan data observasi: menerapkan pemeriksaan ketersediaan data HF Radar per blok waktu sebelum ringkasan deret waktu ditampilkan.",
+          "Evaluasi spasial: mencocokkan titik prediksi dan observasi menggunakan cKDTree, kemudian menyajikan hasil perhitungan RMSE kecepatan dan arah.",
+          "Alur pembaruan data: pipeline lokal menghasilkan keluaran prediksi yang kemudian dikirim ke GitHub untuk diakses oleh backend."
         ],
         "technicalHighlights": [
-          "Pemisahan Beban Komputasi (Local ML vs Serverless Serving): Model LSTM dilatih ulang dan diinferensikan secara berkala di mesin lokal lalu di-push ke GitHub sebagai CSV spasial; FastAPI fokus pada serving, interpolasi grid (matplotlib.tri), dan validasi.",
-          "Caching & Pencegahan Race Condition: Menggabungkan TTL/in-memory cache di backend serta Map cache dan request-ID guard di frontend saat pengguna berpindah baserun atau jam.",
-          "Catatan Hardening & Keamanan: Mengidentifikasi penggunaan token GitHub via config.py dan CORS wildcard (*) di backend sebagai prioritas peningkatan berikutnya (scoped read-only token, secret env rotation, dan pembatasan origin)."
+          "Pemisahan proses: pelatihan ulang dan inferensi LSTM dijalankan pada pipeline lokal, sedangkan FastAPI menangani penyajian data dan proses evaluasi.",
+          "Pengelolaan permintaan data: backend menggunakan cache, sementara frontend menerapkan cache peta dan pemeriksaan request agar pembaruan tampilan tidak saling menimpa.",
+          "Hal yang masih perlu diperkuat: pengelolaan token dan konfigurasi CORS perlu diperketat sebelum sistem digunakan pada lingkungan yang lebih luas.",
+          "Evaluasi model: hasil prediksi perlu terus dibandingkan dengan observasi pada rentang waktu dan cakupan spasial yang memadai. Tampilan metrik di aplikasi merupakan alat bantu evaluasi, bukan klaim bahwa model telah tervalidasi untuk seluruh kondisi."
         ]
       }
     }
